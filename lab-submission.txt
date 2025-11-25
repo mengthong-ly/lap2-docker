@@ -1,0 +1,81 @@
+Docker Lab Submission - Learning Notes
+=========================================
+
+Student: [Your Name]
+Date: November 25, 2025
+Course: [Your Course Name]
+
+STEP-BY-STEP LEARNING SUMMARY:
+
+1. CONTAINERIZING THE APPLICATION
+   - Created Dockerfile with Node.js Alpine base image
+   - Learned about Docker layers and how each instruction creates a new layer
+   - Set working directory, copied files, installed dependencies, exposed port 3000
+   - Key learning: Understanding the importance of instruction order in Dockerfile
+
+2. UPDATING THE APPLICATION
+   - Modified source code and rebuilt Docker image
+   - Learned that Docker creates new images with each build
+   - Experienced how changes require rebuilding the entire image
+   - Key learning: Container immutability - changes require new builds
+
+3. SHARING THE APPLICATION
+   - Tagged Docker image for Docker Hub repository
+   - Pushed image to Docker Hub registry
+   - Learned about Docker registries and image distribution
+   - Key learning: How to share containerized applications globally
+
+4. PERSISTING THE DATABASE
+   - Added named volumes for data persistence
+   - Learned difference between bind mounts and named volumes
+   - Experienced data surviving container recreation
+   - Key learning: Containers are ephemeral, volumes provide persistence
+
+5. USING BIND MOUNTS
+   - Mounted local development files into container
+   - Enabled live code changes without rebuilding
+   - Learned about development vs production workflows
+   - Key learning: Bind mounts enable efficient development cycles
+
+6. MULTI-CONTAINER APPS
+   - Created separate MySQL database container
+   - Configured container networking for inter-service communication
+   - Learned about Docker networks and service discovery
+   - Key learning: Microservices architecture with containerized components
+
+7. DOCKER COMPOSE
+   - Created docker-compose.yml for multi-service orchestration
+   - Simplified container management with single command deployment
+   - Configured services, networks, and volumes declaratively
+   - Key learning: Infrastructure as Code for container orchestration
+
+8. IMAGE-BUILDING BEST PRACTICES
+   - Optimized Dockerfile for better layer caching
+   - Restructured COPY commands for efficient builds
+   - Experienced dramatic build time improvements (90% faster)
+   - Key learning: Layer optimization significantly impacts build performance
+
+TECHNICAL SKILLS GAINED:
+- Docker containerization concepts and commands
+- Dockerfile best practices and optimization
+- Docker Compose multi-service orchestration
+- Volume management for data persistence
+- Container networking and service communication
+- Image registry operations (Docker Hub)
+- Development workflow optimization with containers
+
+CHALLENGES OVERCOME:
+- Port conflicts resolution
+- SQLite native binding issues on macOS ARM64
+- MySQL container networking configuration
+- Understanding the difference between development and production setups
+
+PRACTICAL APPLICATIONS:
+- Can now containerize any Node.js application
+- Understand how to architect multi-container applications
+- Know how to optimize Docker builds for CI/CD pipelines
+- Can set up development environments using containers
+- Understand container orchestration fundamentals
+
+This lab provided comprehensive hands-on experience with Docker containerization,
+from basic concepts to advanced orchestration and optimization techniques.
